@@ -60,8 +60,8 @@ all: main-build
 main-build: ServoNucleoBoard.elf secondary-outputs
 
 # Tool invocations
-ServoNucleoBoard.elf ServoNucleoBoard.map: $(OBJS) $(USER_OBJS) C:\Users\tirth\OneDrive\Desktop\Servo\ Nucleo\ Board\ServoNucleoBoard\STM32F302R8TX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "ServoNucleoBoard.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\tirth\OneDrive\Desktop\Servo Nucleo Board\ServoNucleoBoard\STM32F302R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="ServoNucleoBoard.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+ServoNucleoBoard.elf ServoNucleoBoard.map: $(OBJS) $(USER_OBJS) /home/akarex/STM32CubeIDE/CleanWorkspace/servo-can-test/ServoNucleoBoard/STM32F302R8TX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "ServoNucleoBoard.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/akarex/STM32CubeIDE/CleanWorkspace/servo-can-test/ServoNucleoBoard/STM32F302R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="ServoNucleoBoard.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
