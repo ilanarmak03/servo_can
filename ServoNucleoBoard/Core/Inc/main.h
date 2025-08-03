@@ -74,8 +74,12 @@ void Error_Handler(void);
 #define SWO_Pin GPIO_PIN_3
 #define SWO_GPIO_Port GPIOB
 
-/* USER CODE BEGIN Private defines */
 
+/* USER CODE BEGIN Private defines */
+#define CAN_TX_PIN GPIO_PIN_12
+#define CAN_TX_PORT GPIOA
+#define CAN_RX_PIN GPIO_PIN_11
+#define CAN_RX_PORT GPIOA
 /* USER CODE END Private defines */
 
 #ifdef __cplusplus
